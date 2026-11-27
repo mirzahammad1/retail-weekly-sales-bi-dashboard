@@ -1,0 +1,9 @@
+# Power BI temporary / cache files
+*.pbix.tmp
+*.pbit.tmp
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
