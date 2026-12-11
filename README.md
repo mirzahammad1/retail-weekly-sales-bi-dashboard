@@ -1,3 +1,5 @@
+![Retail Weekly Sales BI Dashboard](assets/banner.png)
+
 # Retail Weekly Sales Executive BI Dashboard (Evo Mart)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -82,6 +84,12 @@ retail-weekly-sales-bi-dashboard/
 
 1. **Interactive Exploration**: Open [`dashboard/evo_mart_sales.pbix`](dashboard/evo_mart_sales.pbix) in **Power BI Desktop** (Windows).
 2. **Executive Preview (No Power BI Required)**: View the exported static report directly in [`reports/evo_mart_report.pdf`](reports/evo_mart_report.pdf).
+
+---
+
+## Executive Dashboard Preview
+
+![Evo Mart Weekly Sales Dashboard Preview](assets/dashboard_preview.png)
 
 ---
 
